@@ -1,0 +1,2 @@
+# SQLMAP CONSOLE uses only the Python standard library.
+# This file is kept for completeness / future optional extras.

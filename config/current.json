@@ -1,0 +1,28 @@
+{
+  "sqlmap_path": null,
+  "output_dir": "./data/output",
+  "options": {
+    "TARGET": null,
+    "REQUEST_FILE": null,
+    "METHOD": "GET",
+    "DATA": null,
+    "COOKIE": null,
+    "HEADERS": null,
+    "USER_AGENT": null,
+    "RANDOM_AGENT": false,
+    "PROXY": null,
+    "AUTH_TYPE": null,
+    "AUTH_CRED": null,
+    "DBMS": null,
+    "TECHNIQUE": "BEUST",
+    "LEVEL": 1,
+    "RISK": 1,
+    "THREADS": 1,
+    "TIMEOUT": 30,
+    "RETRIES": 3,
+    "BATCH": true,
+    "TAMPER": null,
+    "VERBOSITY": 1,
+    "FLUSH_SESSION": false
+  }
+}
